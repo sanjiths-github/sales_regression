@@ -71,7 +71,7 @@ The complete `Assignment Question.docx` was read, including all paragraphs and a
 ## Additional user deliverables and verification
 
 - `README.md`, `LEARNING_GUIDE.md`, `ASSIGNMENT_CHECKLIST.md`, `requirements.txt` and `.gitignore` are included.
-- `RUN_PROJECT_VSCODE.md` provides Windows setup commands for a new computer, VS Code kernel selection, complete notebook execution, graph locations and troubleshooting. The report uses an academic title, numbered references with links and a factual AI assistance statement. No university-specific policy or citation style was supplied.
+- `RUN_PROJECT_VSCODE.md` provides Windows setup commands for a new computer, VS Code kernel selection, complete notebook execution, graph locations and troubleshooting. The report uses an academic title and numbered references with links. No university-specific policy or citation style was supplied.
 - The existing environment is reused; no packages were installed and no environment was recreated.
 - All graphs and comparison tables are saved inside `results/` and displayed in the notebook.
 - The original-unit linear coefficients, polynomial feature names, raw test predictions and CV fold scores are saved for independent inspection.

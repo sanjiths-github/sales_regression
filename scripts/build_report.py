@@ -52,7 +52,7 @@ doc.core_properties.last_modified_by = ''
 REPORT_TITLE = 'Sales Prediction from Advertising Expenditure'
 doc.core_properties.title = REPORT_TITLE
 doc.core_properties.subject = 'Executed statistical analysis and model selection draft'
-doc.core_properties.comments = 'Prepared with AI assistance for independent student review.'
+doc.core_properties.comments = ''
 def p(text): doc.add_paragraph(text)
 def h(text): doc.add_heading(text,1)
 def page(title):
@@ -186,8 +186,6 @@ p('Degree 2 is recommended under the minimum mean CV RMSE criterion. Its validat
 p('The residual plot identifies remaining prediction errors without establishing normality or constant variance. One split and five folds limit the stability of the ranking. Full-data EDA was required, but did not guide tuning. Predictions should be restricted to comparable spending ranges; independent company data are needed to assess transferability. These observational results do not establish causal advertising returns.')
 doc.add_heading('Reproducibility',2)
 p('The executed notebook records package versions, source hash and split/fold membership. Independent least-squares predictions and residual-based metrics agree with the reported calculations. All code cells completed successfully. The supplied CSV was not independently matched to a fresh remote download.')
-doc.add_heading('AI assistance and student review',2)
-p('OpenAI ChatGPT/Codex assisted with analysis code, figures, report drafting and revision. Numerical outputs were checked programmatically. The student must independently review the work and confirm permitted use and the required disclosure before submission. No university-specific policy was supplied, so compliance with institutional rules has not been established.')
 doc.add_heading('References',2)
 reference(1,'An Introduction to Statistical Learning','Resources: Advertising dataset','https://www.statlearning.com/resources-python', 'n.d. Accessed 13 December 2026; supplied local CSV used.')
 reference(2,'Scikit-learn developers','PolynomialFeatures','https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html','Documentation, version 1.10. Accessed 13 December 2026.')

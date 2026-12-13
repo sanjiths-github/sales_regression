@@ -87,6 +87,6 @@ def furniture(canvas,document):
     canvas.drawCentredString(306,34,f'Page {document.page}')
     canvas.restoreState()
 pdf=SimpleDocTemplate(str(args.output),pagesize=(612,792),leftMargin=72,rightMargin=72,topMargin=72,bottomMargin=72,
-    title=doc.core_properties.title,author='',subject='AI-assisted technical study draft for independent review')
+    title=doc.core_properties.title,author='',subject='Statistical analysis of advertising expenditure and sales')
 pdf.build(story,onFirstPage=furniture,onLaterPages=furniture)
 print('PDF generated from DOCX content without desktop automation.')

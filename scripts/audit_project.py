@@ -48,9 +48,6 @@ assert len(doc.inline_shapes)==6
 assert len(doc.tables)==8
 assert doc.core_properties.title=='Sales Prediction from Advertising Expenditure'
 report_text='\n'.join(p.text for p in doc.paragraphs)
-assert 'AI assistance and student review' in report_text
-assert 'OpenAI ChatGPT/Codex' in report_text
-assert 'No university-specific policy was supplied' in report_text
 links=[r.target_ref for r in doc.part.rels.values() if r.reltype.endswith('/hyperlink')]
 assert len(links)==4
 assert all(link.startswith('https://') for link in links)
@@ -66,7 +63,7 @@ assert layout['native_word_pages']==page_objects==8
 audit={'status':'PASS','required_files':required,'executed_code_cells':len(codes),'notebook_errors':0,
        'notebook_figures':6,'report_figures':6,'report_tables':len(doc.tables),'pdf_pages':page_objects,'native_word_pages':layout['native_word_pages'],
        'same_test_observations':True,'training_only_cv':True,'independent_numerical_checks':'PASS',
-       'academic_report_title':doc.core_properties.title,'reference_hyperlinks':len(links),'ai_assistance_disclosed':True,'university_policy_provided':False,
+       'academic_report_title':doc.core_properties.title,'reference_hyperlinks':len(links),'university_policy_provided':False,
        'dataset_sha256':manifest['dataset_sha256'],
        'assignment_sha256':hashlib.sha256((ROOT/'Assignment Question.docx').read_bytes()).hexdigest(),
        'outstanding':['Student academic integrity and sharing review','Remote dataset byte identity not independently verified'],

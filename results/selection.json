@@ -1,0 +1,6 @@
+{
+  "criterion": "minimum mean training-only 5-fold validation RMSE",
+  "selected_degree": 2,
+  "seed": 42,
+  "test_used_for_selection": false
+}

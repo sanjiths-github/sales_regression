@@ -1,0 +1,7 @@
+model,term,coefficient
+Simple,Intercept,7.119638430592953
+Simple,TV,0.046529733705443346
+Multiple,Intercept,2.979067338122629
+Multiple,TV,0.044729517468716326
+Multiple,radio,0.18919505423437652
+Multiple,newspaper,0.0027611143413671935

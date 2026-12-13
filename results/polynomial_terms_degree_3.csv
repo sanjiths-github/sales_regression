@@ -1,0 +1,20 @@
+term_in_standardized_inputs
+TV
+radio
+newspaper
+TV^2
+TV radio
+TV newspaper
+radio^2
+radio newspaper
+newspaper^2
+TV^3
+TV^2 radio
+TV^2 newspaper
+TV radio^2
+TV radio newspaper
+TV newspaper^2
+radio^3
+radio^2 newspaper
+radio newspaper^2
+newspaper^3

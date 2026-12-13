@@ -1,0 +1,7 @@
+model,manual_metrics_match,independent_lstsq_matches,same_test_rows
+Simple,True,True,True
+Multiple,True,True,True
+Polynomial 2,True,True,True
+Polynomial 3,True,True,True
+Polynomial 4,True,True,True
+Polynomial 5,True,True,True

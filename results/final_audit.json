@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "required_files": [
+    "notebooks/sales_regression.ipynb",
+    "report/technical_report.docx",
+    "report/technical_report.pdf",
+    "README.md",
+    "LEARNING_GUIDE.md",
+    "ASSIGNMENT_CHECKLIST.md",
+    "requirements.txt",
+    ".gitignore",
+    "RUN_PROJECT_VSCODE.md"
+  ],
+  "executed_code_cells": 7,
+  "notebook_errors": 0,
+  "notebook_figures": 6,
+  "report_figures": 6,
+  "report_tables": 8,
+  "pdf_pages": 8,
+  "native_word_pages": 8,
+  "same_test_observations": true,
+  "training_only_cv": true,
+  "independent_numerical_checks": "PASS",
+  "academic_report_title": "Sales Prediction from Advertising Expenditure",
+  "reference_hyperlinks": 4,
+  "ai_assistance_disclosed": true,
+  "university_policy_provided": false,
+  "dataset_sha256": "5d88819733db0d929716e9c8fa87f20fe1ec12a9ba2feb43ed7e69e585ace3ad",
+  "assignment_sha256": "f7955db0907f3eec5e86ff087b9e22ac09246c58605d48e6ab84309cdedc109b",
+  "outstanding": [
+    "Student academic integrity and sharing review",
+    "Remote dataset byte identity not independently verified"
+  ],
+  "visual_review": "PASS: all eight native Word-exported PDF pages rendered and inspected at full resolution."
+}
